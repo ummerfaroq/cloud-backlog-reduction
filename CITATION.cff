@@ -6,7 +6,9 @@ date-released: 2026-11-17
 license: Apache-2.0
 repository-code: "https://github.com/ummerfaroq/cloud-backlog-reduction"
 authors:
-  - alias: ummerfaroq
+  - given-names: Ummer
+    family-names: Farooq
+    alias: ummerfaroq
 keywords:
   - cloud forensics
   - alert triage

@@ -144,7 +144,7 @@ If you use this work, please cite it (GitHub's *Cite this repository* button use
 ```bibtex
 @software{acfi_br_2026,
   title   = {{ACFI-BR}: Risk-controlled backlog reduction for cloud forensic audit logs},
-  author  = {ummerfaroq},
+  author  = {Farooq, Ummer},
   year    = {2026},
   version = {2.0.0},
   url     = {https://github.com/ummerfaroq/cloud-backlog-reduction}

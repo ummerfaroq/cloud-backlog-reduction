@@ -8,7 +8,7 @@ version = "2.0.0"
 description = "Risk-controlled backlog reduction for cloud forensic audit logs (conformal triage, case aggregation, XAI, SOC queue simulation)"
 readme = "README.md"
 license = { text = "Apache-2.0" }
-authors = [{ name = "ummerfaroq" }]
+authors = [{ name = "Ummer Farooq" }]
 requires-python = ">=3.10"
 keywords = ["cloud forensics", "CloudTrail", "Microsoft 365", "SOC", "alert triage", "conformal prediction", "explainable AI"]
 classifiers = [
