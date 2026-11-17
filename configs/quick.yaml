@@ -1,0 +1,7 @@
+# Smoke test: one seed, capped training rows, small bootstrap and LLM budgets.
+notebook: v2
+input_dir: data/raw
+output_dir: outputs/quick
+quick: true
+llm_mode: advisory
+timeout: 3600

@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+.tox/
+.pytest_cache/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Study data and outputs (large; see data/README.md)
+data/raw/
+outputs/
+acfi_working/
+*.zip
+state.pkl
+*.pkl
+
+# Secrets
+.env
+*.key
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

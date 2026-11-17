@@ -1,0 +1,6 @@
+# Original study (notebook v1), kept for comparison with the revised version.
+notebook: v1
+input_dir: data/raw
+output_dir: outputs/v1_full
+quick: false
+timeout: -1

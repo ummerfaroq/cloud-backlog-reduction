@@ -1,0 +1,9 @@
+# Full revised study (notebook v2): 3 seeds, 5 chronological partitions, rolling-origin evaluation.
+# Fine-grained knobs (alpha grid, case gap, queue staffing, ...) live in cell E0.2 of the notebook.
+notebook: v2
+input_dir: data/raw          # the three datasets, see data/README.md
+output_dir: outputs/v2_full
+quick: false
+llm_mode: advisory           # advisory: the LLM never closes anything | gated: closes only if its calibrated gate passes
+pin_versions: false
+timeout: -1                  # seconds per cell, -1 = no limit
